@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff5fa2"/>
+      <stop offset=".55" stop-color="#a26bff"/>
+      <stop offset="1" stop-color="#ff8e3c"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#halo)"/>
+  <g font-family="Rubik, Heebo, system-ui, sans-serif" fill="#fff" text-anchor="middle">
+    <text x="600" y="220" font-size="72" font-weight="800" letter-spacing="-1">הילוש מתוקים</text>
+    <text x="600" y="310" font-size="44" font-weight="600" opacity=".95">חנות הממתקים של אשקלון</text>
+    <text x="600" y="400" font-size="120">🍭 🍫 🍬 🧁 💝</text>
+    <text x="600" y="500" font-size="28" opacity=".9">מארזים · זרי סוכריות · שוקולדים מיובאים · משלוחים</text>
+  </g>
+</svg>

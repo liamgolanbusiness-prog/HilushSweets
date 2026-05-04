@@ -1,0 +1,15 @@
+{
+  "name": "הילוש מתוקים – אשקלון",
+  "short_name": "הילוש מתוקים",
+  "description": "חנות הממתקים, השוקולדים וזרי הסוכריות של אשקלון",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#ff5fa2",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
